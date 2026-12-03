@@ -1,0 +1,25 @@
+PORTOFOLIO GITA — SIAP DIBUKA
+
+1. Ekstrak ZIP ini.
+2. Buka index.html di Chrome, Edge, Firefox, atau Safari.
+3. index.html sudah berada langsung di bagian utama ZIP (tanpa folder pembungkus).
+
+FITUR WEBSITE
+- Tombol Bahasa Indonesia / English tersedia di menu samping. Pilihan bahasa disimpan di browser.
+- Tema terang/gelap dan tombol jeda animasi tetap tersedia.
+- Bagian profil, pendidikan, kemampuan, dan tiga project interaktif tetap dipertahankan dari portofolio awal.
+- Halaman Sertifikat dapat dibuka dari menu atau tombol pada halaman utama. Dua sertifikat SoloLearn (Introduction to HTML dan Introduction to CSS) sudah disertakan.
+- Kontak WhatsApp, Instagram, dan email tersedia di bagian paling akhir halaman.
+
+INTERACTIVE LAB
+- Simple Calculator: operasi hitung dasar, mendukung keyboard.
+- Mini Quiz: tiga pertanyaan visual, tersedia dalam Bahasa Indonesia dan English.
+- Daily List: tambah, centang, dan hapus tugas.
+
+KONTAK / KONFIGURASI
+- Data kontak dapat diubah di config.js pada PORTFOLIO_CONTACT.
+- Foto profil dan data project juga dapat diperbarui melalui config.js.
+- Sertifikat tambahan dapat diletakkan di folder asset dengan nama prestasi3.jpg, prestasi4.png, dan seterusnya.
+
+HOSTING VERCEL
+Unggah isi ZIP ke root repository. Build menggunakan perintah node scripts/build-prestasi.mjs dan output dist.
