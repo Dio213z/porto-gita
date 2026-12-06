@@ -1,11 +1,12 @@
 // Foto profil: isi URL langsung menuju gambar, atau path seperti assets/fotoprofil.jpg.
 // Foto orang di referensi tidak dipakai sebagai identitas Gita.
 window.PORTFOLIO_PROFILE = { imageUrl: "https://files.catbox.moe/o0qg3i.jpg", imageAlt: "Foto Gita Lidia Oktavia", objectPosition: "center" };
-// Kontak belum diberikan. Username Instagram tanpa @.
+// Kontak. Username Instagram tanpa @; LinkedIn memakai URL profil.
 window.PORTFOLIO_CONTACT = {
   whatsapp: "083870808643",
   email: "gitalidia25@gmail.com",
-  instagram: "lidiaaoktv"
+  instagram: "lidiaaoktv",
+  linkedin: "https://www.linkedin.com/in/gita-lidia-996130452/"
 };
 
 // Data Experiment Lab (04 / EXPERIMENT LAB)

@@ -11,7 +11,7 @@
       "experiments.eyebrow":"04 / LAB EKSPERIMEN", "experiments.title":"Eksplorasi,<em> karya visual.</em>", "experiments.description":"Eksplorasi ide, antarmuka visual, dan eksperimen kode.",
       "certificates.eyebrow":"05 / DINDING SERTIFIKAT", "certificates.title":"Belajar, lalu <em>bertumbuh.</em>", "certificates.description":"Lihat sertifikat kursus yang telah kuselesaikan.", "certificates.button":"Lihat sertifikat ↗",
       "gallery.back":"← Kembali ke portofolio", "gallery.eyebrow":"05 / DINDING SERTIFIKAT", "gallery.title":"Langkah kecil.<br><em>Pencapaian berarti.</em>", "gallery.description":"Sertifikat kursus yang menjadi bagian dari perjalanan belajarku di dunia web development.", "gallery.subheading":"SOLOLEARN / KURSUS SELESAI", "gallery.sectionTitle":"Sertifikat <em>kursus.</em>", "gallery.count":"02 SERTIFIKAT", "gallery.loading":"Menyiapkan sertifikat…", "gallery.emptyTitle":"Sertifikat akan segera hadir.", "gallery.emptyDescription":"Dokumentasi sertifikat belum dapat ditampilkan.", "gallery.openFull":"Buka gambar penuh ↗",
-      "contact.eyebrow":"06 / MARI TERHUBUNG", "contact.title":"Awali dengan<br><em>sebuah halo.</em>", "contact.description":"Terima kasih sudah menjelajahi ruang digitalku.", "contact.whatsapp":"WhatsApp", "contact.instagram":"Instagram", "contact.email":"Email",
+      "contact.eyebrow":"06 / MARI TERHUBUNG", "contact.title":"Awali dengan<br><em>sebuah halo.</em>", "contact.description":"Terima kasih sudah menjelajahi ruang digitalku.", "contact.whatsapp":"WhatsApp", "contact.instagram":"Instagram", "contact.email":"Email", "contact.linkedin":"LinkedIn",
       "footer.tagline":"Belajar dengan tekun. Berkarya dengan rasa ingin tahu.", "footer.top":"Kembali ke atas ↑"
     },
     en: {
@@ -24,7 +24,7 @@
       "experiments.eyebrow":"04 / EXPERIMENT LAB", "experiments.title":"Exploring <em>visual ideas.</em>", "experiments.description":"Exploring ideas, visual interfaces, and coding experiments.",
       "certificates.eyebrow":"05 / CERTIFICATE WALL", "certificates.title":"Learn, then <em>grow.</em>", "certificates.description":"Explore the course certificates I've earned.", "certificates.button":"View certificates ↗",
       "gallery.back":"← Back to portfolio", "gallery.eyebrow":"05 / CERTIFICATE WALL", "gallery.title":"Small steps.<br><em>Meaningful milestones.</em>", "gallery.description":"Course certificates that are part of my learning journey in web development.", "gallery.subheading":"SOLOLEARN / COMPLETED COURSES", "gallery.sectionTitle":"Course <em>certificates.</em>", "gallery.count":"02 CERTIFICATES", "gallery.loading":"Loading certificates…", "gallery.emptyTitle":"Certificates coming soon.", "gallery.emptyDescription":"Certificate images are not available yet.", "gallery.openFull":"Open full image ↗",
-      "contact.eyebrow":"06 / LET'S CONNECT", "contact.title":"Start with<br><em>a hello.</em>", "contact.description":"Thank you for exploring my digital space.", "contact.whatsapp":"WhatsApp", "contact.instagram":"Instagram", "contact.email":"Email",
+      "contact.eyebrow":"06 / LET'S CONNECT", "contact.title":"Start with<br><em>a hello.</em>", "contact.description":"Thank you for exploring my digital space.", "contact.whatsapp":"WhatsApp", "contact.instagram":"Instagram", "contact.email":"Email", "contact.linkedin":"LinkedIn",
       "footer.tagline":"Designed to learn. Built to explore.", "footer.top":"Back to top ↑"
     }
   };

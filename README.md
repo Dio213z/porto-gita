@@ -57,6 +57,8 @@ Kode modal dan renderer demo kini tertanam di index.html agar tidak tertinggal s
 ## Pembaruan versi ini
 - Toggle Bahasa Indonesia / English di halaman utama dan halaman sertifikat.
 - Dua sertifikat SoloLearn disertakan pada `asset/prestasi1.jpg` (Introduction to HTML) dan `asset/prestasi2.jpg` (Introduction to CSS).
-- Kontak WhatsApp, Instagram, dan email ditampilkan sebagai tautan aktif di footer.
+- Kontak WhatsApp, Instagram, LinkedIn, dan email ditampilkan sebagai tautan aktif di footer.
 - File `language.js` dimuat di kedua halaman dan sudah dimasukkan ke proses build Vercel.
 - ZIP distribusi menempatkan `index.html` langsung di root, tanpa folder pembungkus.
+
+- `PORTFOLIO_CONTACT.linkedin`: URL profil LinkedIn.

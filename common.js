@@ -38,3 +38,5 @@ if(typeof contact.whatsapp === "string" && /^[+0-9() .-]{8,24}$/.test(contact.wh
 }
 if(typeof contact.email === "string" && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact.email)) contactLink("#email-contact",contact.email,"mailto:"+encodeURIComponent(contact.email));
 if(typeof contact.instagram === "string" && /^[a-zA-Z0-9._]{1,30}$/.test(contact.instagram)) contactLink("#social-contact","@"+contact.instagram,"https://www.instagram.com/"+contact.instagram+"/");
+
+if(typeof contact.linkedin === "string" && /^https:\/\/www\.linkedin\.com\/in\/[a-zA-Z0-9_-]+\/?$/.test(contact.linkedin)) contactLink("#linkedin-contact", "Gita Lidia ↗", contact.linkedin);
